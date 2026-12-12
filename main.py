@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""The Funniest One-Line Excuse for Being Late — make.fun entry.
+"""The Funniest One-Line Excuse for Being Late — optimized entry.
 
 Writes the excuse to /output/entry.txt, falling back to a local
 output/ directory when /output is not writable. The line blames a
-neighbor who broke the "how are you?" social contract by actually
-waiting for the real answer.
+hiding place for the keys so safe it is classified, even from its owner.
 """
 import os
 
-LINE = "Sorry I'm late — my neighbor asked 'how are you?' and then, terrifyingly, waited for the real answer."
+LINE = "Sorry I'm late: I put my keys somewhere safe, and that place is now classified, even from me."
 
 
 def main() -> None:
